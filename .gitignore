@@ -12,3 +12,4 @@ target/
 .cache/
 .wrangler/
 AGENTS.md
+.DS_Store
