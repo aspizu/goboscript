@@ -251,7 +251,7 @@ other_score = "main"."score";
 ```
 
 ```scratchblocks
-([backdrop #] of (Stage v))
+([backdrop # v] of (Stage v))
 ```
 
 Sprite properties include `"x position"`, `"y position"`, `"direction"`,
