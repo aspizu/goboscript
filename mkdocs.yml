@@ -104,6 +104,7 @@ repo_url: https://github.com/aspizu/goboscript
 edit_uri: edit/main/docs/
 repo_name: goboscript
 site_author: Priyanshu Dangare
+copyright: Copyright © 2024 <a href="https://aspiz.uk/">Priyanshu Dangare</a>
 site_url: https://aspiz.uk/goboscript/docs/
 markdown_extensions:
   - admonition
@@ -140,4 +141,6 @@ extra:
       link: https://github.com/aspizu
     - icon: fontawesome/brands/discord
       link: https://discord.gg/mKQqsJ6UtK
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/aspizu_
 use_directory_urls: false
