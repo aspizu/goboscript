@@ -1,5 +1,10 @@
 # Install
 
+!!! info "Is your team hiring?"
+
+    I'm Priyanshu Dangare, the author of goboscript, and I'm looking for a new role.
+    [View my portfolio](https://priyanshu.has-a.computer/).
+
 ## Install from source
 
 Clones and installs the latest version from the git repository. Requires `git` and the
