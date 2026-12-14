@@ -11,19 +11,13 @@
   <strong><a href="https://github.com/aspizu/backpack">Package Manager</a></strong>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/og-image-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/og-image-light.webp" />
-  <img alt="goboscript screenshot" src="docs/assets/og-image-light.webp" />
-</picture>
+https://github.com/user-attachments/assets/421180bf-8938-4640-bce7-18c00b55819b
 
 ![Matrix](https://img.shields.io/matrix/goboscript%3Amatrix.org?logo=matrix&label=goboscript%3Amatrix.org) [![Discord](https://img.shields.io/discord/1462182798210109505?style=flat&logo=discord&label=Discord)](https://discord.gg/mKQqsJ6UtK) ![GitHub License](https://img.shields.io/github/license/aspizu/goboscript)
 
 goboscript is a text-based programming language that compiles to Scratch. Write
 your project as plain text and compile it into a `.sb3` file that opens in the
 Scratch editor, TurboWarp, or on the Scratch website.
-
-[**Watch goboscript in action (45 seconds)**](https://aspiz.uk/goboscript/docs/assets/goboscript-promo-video.mp4)
 
 goboscript makes developing advanced Scratch projects fast. The syntax is concise
 and easy to read, and because projects are plain text, you get the full power of
