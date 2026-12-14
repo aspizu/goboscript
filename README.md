@@ -11,11 +11,7 @@
   <strong><a href="https://github.com/aspizu/backpack">Package Manager</a></strong>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/og-image-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/og-image-light.webp" />
-  <img alt="goboscript screenshot" src="docs/assets/og-image-light.webp" />
-</picture>
+https://github.com/user-attachments/assets/421180bf-8938-4640-bce7-18c00b55819b
 
 ![Matrix](https://img.shields.io/matrix/goboscript%3Amatrix.org?logo=matrix&label=goboscript%3Amatrix.org) [![Discord](https://img.shields.io/discord/1462182798210109505?style=flat&logo=discord&label=Discord)](https://discord.gg/mKQqsJ6UtK) ![GitHub License](https://img.shields.io/github/license/aspizu/goboscript)
 
