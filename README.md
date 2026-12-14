@@ -23,6 +23,8 @@ goboscript is a text-based programming language that compiles to Scratch. Write
 your project as plain text and compile it into a `.sb3` file that opens in the
 Scratch editor, TurboWarp, or on the Scratch website.
 
+[**Watch goboscript in action (45 seconds)**](https://aspiz.uk/goboscript/docs/assets/goboscript-promo-video.mp4)
+
 goboscript makes developing advanced Scratch projects fast. The syntax is concise
 and easy to read, and because projects are plain text, you get the full power of
 modern tooling:
