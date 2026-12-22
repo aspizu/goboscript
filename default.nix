@@ -5,6 +5,7 @@
   openssl,
   vscode-utils,
   installShellFiles,
+  stdenv,
 }: let
   inherit (builtins.fromTOML (builtins.readFile ./Cargo.toml)) package;
 in rec {
@@ -19,7 +20,7 @@ in rec {
 
     nativeBuildInputs = [pkg-config installShellFiles];
     buildInputs = [openssl];
-    postInstall = ''
+    postInstall = lib.optionalString (stdenv.buildPlatform.canExecute stdenv.hostPlatform) ''
       installShellCompletion --cmd goboscript \
         --bash <($out/bin/goboscript completions bash) \
         --fish <($out/bin/goboscript completions fish) \
