@@ -5,7 +5,8 @@ configuration.
 
 ## Standard Library Version
 
-If not provided, the latest version is picked (Updates fetched daily)
+If not provided, the latest version is picked. The selected version is cached for
+seven days before checking for updates on a subsequent build.
 
 ```toml
 std = "2.1.0" # default is unset
@@ -18,6 +19,8 @@ Specify the order in which sprites are layered, by default the order is alphabet
 ```toml
 layers = ["sprite_name_1", "sprite_name_2"]
 ```
+
+Sprites are listed from back to front.
 
 ## Bitmap Resolution
 
@@ -96,11 +99,14 @@ stage_height = 480 # default is 360
 
 ## Notes
 
-Embeds the contents of a file as a comment inside the Stage.
+Add credits, instructions, or other project notes to the Stage using a text file.
 
 ```toml
 notes = "NOTES.md" # default is unset
 ```
 
-The comment is skipped if the file is missing or empty, and text longer than 8000
-characters is truncated.
+Notes appear in a Stage comment beneath the goboscript logo.
+The logo is included even when no notes are provided. Comments longer than
+8000 characters are shortened.
+
+The notes path is relative to the project directory.

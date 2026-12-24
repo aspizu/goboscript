@@ -1,5 +1,10 @@
 # Install
 
+!!! info "Is your team hiring?"
+
+    I'm Priyanshu, the maintainer of goboscript, and I'm looking for a new role.
+    [View my portfolio](https://priyanshu.has-a.computer/).
+
 ## Install from source
 
 Clones and installs the latest version from the git repository. Requires `git` and the
@@ -47,7 +52,7 @@ The demo devshell can be accessed with `nix develop github:aspizu/goboscript#dem
 
 ### Nixos standalone installation (flake)
 
-To install the goboscript *compiler*, you can add `goboscript.packages.${pkgs.stdenv.hostPlatform.system}.goboscript` to your system packages list.
+To install the goboscript _compiler_, you can add `goboscript.packages.${pkgs.stdenv.hostPlatform.system}.goboscript` to your system packages list.
 For nix flakes, add the input `goboscript` and add it to `environment.systemPackages` in your flake like so:
 
 [This repository](https://codeberg.org/rtk/dotfiles) is an example usage of the goboscript flake.
