@@ -37,6 +37,8 @@ nav:
           - Looks: language/reporters/looks.md
           - Sound: language/reporters/sound.md
           - Sensing: language/reporters/sensing.md
+          - Music: language/reporters/music.md
+          - TurboWarp: language/reporters/turbowarp.md
       - Custom Blocks: language/custom-blocks.md
       - Functions: language/functions.md
       - Enums: language/enums.md
@@ -53,6 +55,7 @@ nav:
       - Notepad++: editor-integration/notepad++.md
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/goboscript.svg
   favicon: assets/goboscript.svg
   features:
@@ -101,6 +104,7 @@ repo_url: https://github.com/aspizu/goboscript
 edit_uri: edit/main/docs/
 repo_name: goboscript
 site_author: Priyanshu Dangare
+copyright: Copyright © 2024 <a href="https://aspiz.uk/">Priyanshu Dangare</a>
 site_url: https://aspiz.uk/goboscript/docs/
 markdown_extensions:
   - admonition
@@ -137,4 +141,6 @@ extra:
       link: https://github.com/aspizu
     - icon: fontawesome/brands/discord
       link: https://discord.gg/mKQqsJ6UtK
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/aspizu_
 use_directory_urls: false
